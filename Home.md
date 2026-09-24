@@ -4,12 +4,6 @@ The purpose of this project is to gain familiarity with database design and impl
 
 When completed, this project will include a  MySql database connected to a department server. C# will be used to implement the gui. 
 
-The project's relational scheme is as follows
-
-<img width="1454" height="1240" alt="image" src="https://github.com/user-attachments/assets/c9fd9f3e-2f3e-48da-9754-6a8a990b2993" />
-
-
-
 The project's members are:
 
 Christian Turner

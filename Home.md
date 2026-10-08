@@ -2,7 +2,7 @@ This is CS3230's project. a database application that models a healthcare system
 
 The purpose of this project is to gain familiarity with database design and implementation, techniques for interacting with Database Management Systems in several programming languages, and specifying queries in SQL, DDL, and DML.
 
-When completed, this project will include a  MySql database connected to a department server. C# will be used to implement the gui. 
+When completed, this project will include a  MySql database connected to a department server. C# will be used to implement a windows forms gui. 
 
 The project's members are:
 

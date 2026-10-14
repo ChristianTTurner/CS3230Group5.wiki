@@ -10,9 +10,15 @@
 - Log out - 1 Hour
 
 ## Task C: Create/Edit/Search Patient William Vanderboom
-- Create patient: 3 Hours
-- Edit patient: 2 Hours
-- Search patient: 2 Hours
+- Create patient: 
+    estimated time - 3 Hours
+    actual time - 3 Hours
+- Edit patient: 
+    estimated time - 2 Hours
+    actual time - 1 Hour
+- Search patient: 
+    estimated time - 2 Hours
+    actual time - 1 Hour
 
 ## Task D: Add/Update/View Nurse & Create Appointment — Yeni Almanza
 

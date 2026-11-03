@@ -9,3 +9,15 @@
 * Search & View Patients’ visit info (ex. checkup info, tests ordered, etc.). **Estimated: 1 hour**
 * Allow admins to access stats for dates. **Estimated: 1.5 hours**
 > **Estimated Total: 5.5 hours     Actual Total: 7 hours**
+
+### Sprint 2 Revisions (Myles Debro)
+* Create DAL for Logging In. **Estimated: 1 hour**
+* Make model class for SignedInUser. **Estimated: 1.5 hours**
+* Store hashed passwords. **Estimated: 2 hours**
+> **Estimated Total: 4.5 hours     Actual Total: TBD**
+### Sprint 3 Tasks (Myles Debro)
+* Implement Edit Appointment if not day of. **Estimated: 2 hours**
+* Implement Cancel Appointment. **Estimated: 1 hour**
+* Search Appointments to show Appointment information. **Estimated: 3 hours**
+* Include pop-up error messages and confirmation pop-ups as needed. **Estimated: 0.5 hours**
+> **Estimated Total: 6.5 hours     Actual Total: 7.5 hours**

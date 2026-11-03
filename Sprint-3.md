@@ -8,4 +8,4 @@
 * Enter Initial Diagnosis. **Estimated: 1 hour**
 * Search & View Patients’ visit info (ex. checkup info, tests ordered, etc.). **Estimated: 1 hour**
 * Allow admins to access stats for dates. **Estimated: 1.5 hours**
-> **Estimated Total: 5.5 hours     Actual Total: hours**
+> **Estimated Total: 5.5 hours     Actual Total: 7 hours**

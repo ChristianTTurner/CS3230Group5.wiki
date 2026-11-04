@@ -9,7 +9,7 @@ The project's members are:
 Christian Turner
 ct00185@my.westga.edu
 
-Kyndall Debro
+Myles Debro
 kd00245@my.westga.edu
 
 William Vanderboom

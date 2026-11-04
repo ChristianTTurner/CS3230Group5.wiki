@@ -21,3 +21,13 @@
 * Search Appointments to show Appointment information. **Estimated: 3 hours**
 * Include pop-up error messages and confirmation pop-ups as needed. **Estimated: 0.5 hours**
 > **Estimated Total: 6.5 hours     Actual Total: 7.5 hours**
+
+### Sprint 2 Revisions(Christian Turner)
+* Make phone numbers nonunique. **Estimated 30 minutes: Actual: 30 minutes**
+
+### Sprint 3 Tasks (Christian Turner)
+* Enter test results. **Estimated: 4 hours: Actual: 5 hours**
+* Enter final diagnosis. **Estimated: 5 hours: Actual: 5 hours**
+> **Estimated Total: 9 hours     Actual Total: 10 hours**
+
+

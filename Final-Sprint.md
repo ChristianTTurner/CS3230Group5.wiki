@@ -15,10 +15,10 @@
 > **Estimated Total: TODO     Actual Total: TODO**
 
 ### Sprint 3 Revisions (Christian Turner)
-* Order tests should not involve the database until after the order is confirmed. **Estimated: TODO Actual: TODO**
-* Show the abnormality after the value is entered instead of after clicking the save button. **Estimated: TODO Actual: TODO**
-* Add comments for classes (double check classes). **Estimated: TODO Actual: TODO**
-> **Estimated Total: TODO     Actual Total: TODO**
+* Order tests should not involve the database until after the order is confirmed. **Estimated: 1 hour Actual: 1 hour**
+* Show the abnormality after the value is entered instead of after clicking the save button. **Estimated: 1 hour Actual: 2 hours**
+* Add comments for classes (double check classes). **Estimated: 30 mins Actual: 30 mins**
+> **Estimated Total: 2 hours 30 mins Actual Total: 3 hours 3o mins**
 
 ## Sprint 4 Tasks
 
@@ -31,6 +31,6 @@
 > **Estimated Total: TODO     Actual Total: TODO**
 
 ### Sprint 4 Tasks (Christian Turner)
-* Submit details of the database: final relational database schema, the SQL statements used to create the DB, and a README with usernames and passwords for demoing and any installs of packages or libraries needed. **Estimated: TODO Actual: TODO**
-* Get the connection string from configuration (may already be implemented; double check and implement if not). **Estimated: TODO Actual: TODO**
-> **Estimated Total: TODO     Actual Total: TODO**
+* Submit details of the database: final relational database schema, the SQL statements used to create the DB, and a README with usernames and passwords for demoing and any installs of packages or libraries needed. **Estimated: 30 Actual: 30**
+* Get the connection string from configuration (may already be implemented; double check and implement if not). **Estimated: 2 hours Actual: 6 hours**
+> **Estimated Total: 2 hours 30 mins     Actual Total: 6 hours 30 minutes**

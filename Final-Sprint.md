@@ -5,7 +5,7 @@
 * Allow temperature to have a decimal point. **Estimated: 1 hour  Actual: 1 hour**
 * Double check that state is not editable on the creation pages (patient and nurse). **Estimated: 1 hour  Actual: 1.5 hours**
 * Add comments for classes (double check classes). **Estimated: 3 hours Actual: 2 hours**
-> **Estimated Total: 5 hours 30 minutes     Actual Total: 4 hours 50 minutes **
+> **Estimated Total: 5 hours 30 minutes     Actual Total: 4 hours 50 minutes**
 
 ### Sprint 3 Revisions (Myles Debro)
 * Admin should not have nurse features. **Estimated: 0.5 hrs Actual: 0.5 hrs**
